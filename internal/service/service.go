@@ -6,7 +6,7 @@ import (
 	"github.com/Yandex-Practicum/go1fl-sprint6-final/pkg/morse"
 )
 
-func detectWithConvert(input string) (string, error) {
+func DetectWithConvert(input string) (string, error) {
 	if input == "" {
 		return "", nil
 	}
